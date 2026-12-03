@@ -72,7 +72,7 @@ saas-growth-analytics/
 │   ├── generate_all.py               # Runs missing generators in dependency order
 │   ├── run_sql_local.py              # Runs all 24 SQL queries locally via DuckDB
 │   └── load_postgres.py              # Optional PostgreSQL schema + CSV loader
-├── Business_Insights_and_Recommendations.md  # Authoritative insights & recommendations (Q1–Q24)
+├── SaaS_Growth_Product_Analytics_Executive_Brief.pdf  # Executive Brief & Decision Readout PDF
 ├── SaaS_Analytics_Dashboards.pbit    # 3-page Power BI template
 ├── requirements.txt                  # Python dependencies
 ├── .env.example                      # Optional PostgreSQL environment template
@@ -144,7 +144,7 @@ python -m jupyter notebook notebooks\EDA.ipynb
 
 ## Key Analytical Findings
 
-All findings are from the **synthetic** dataset and reflect observed associations rather than causal relationships. See [Business_Insights_and_Recommendations.md](Business_Insights_and_Recommendations.md) for the complete validated analysis, KPI dictionary, reconciliations, and strategic recommendations.
+All findings are from the **synthetic** dataset and reflect observed associations rather than causal relationships. See the [SaaS Growth and Product Analytics Executive Brief (PDF)](SaaS_Growth_Product_Analytics_Executive_Brief.pdf) for the executive readout, key tables, measurement caveats, and decision priorities.
 
 | Area | Verified Finding |
 |---|---|
