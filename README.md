@@ -1,4 +1,4 @@
-# SaaS Growth & Product Analytics
+# SaaS Growth and Product Analytics
 
 **End-to-end SaaS product, revenue, retention, and marketing analytics using Python, DuckDB, PostgreSQL SQL, and Power BI.**
 
@@ -72,7 +72,7 @@ saas-growth-analytics/
 │   ├── generate_all.py               # Runs missing generators in dependency order
 │   ├── run_sql_local.py              # Runs all 24 SQL queries locally via DuckDB
 │   └── load_postgres.py              # Optional PostgreSQL schema + CSV loader
-├── Business_Insights.md              # Documented findings for Q1–Q24
+├── Business_Insights_and_Recommendations.md  # Authoritative insights & recommendations (Q1–Q24)
 ├── SaaS_Analytics_Dashboards.pbit    # 3-page Power BI template
 ├── requirements.txt                  # Python dependencies
 ├── .env.example                      # Optional PostgreSQL environment template
@@ -144,7 +144,7 @@ python -m jupyter notebook notebooks\EDA.ipynb
 
 ## Key Analytical Findings
 
-All findings are from the **synthetic** dataset and reflect observed associations rather than causal relationships. See [Business_Insights.md](Business_Insights.md) for all 24 query insights.
+All findings are from the **synthetic** dataset and reflect observed associations rather than causal relationships. See [Business_Insights_and_Recommendations.md](Business_Insights_and_Recommendations.md) for the complete validated analysis, KPI dictionary, reconciliations, and strategic recommendations.
 
 | Area | Verified Finding |
 |---|---|
