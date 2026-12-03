@@ -1,5 +1,5 @@
 -- =====================================================
--- PRODUCT ANALYTICS & USER GROWTH
+-- PRODUCT ANALYTICS AND SAAS GROWTH
 -- =====================================================
 
 -- PostgreSQL Table Creation

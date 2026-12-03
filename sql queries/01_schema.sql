@@ -1,5 +1,5 @@
 -- =====================================================
--- PRODUCT ANALYTICS & USER GROWTH — POSTGRESQL SCHEMA
+-- PRODUCT ANALYTICS AND SAAS GROWTH — POSTGRESQL SCHEMA
 -- =====================================================
 -- Target database name expected by SaaS_Analytics_Dashboards.pbit:
 --   "Product Analytics (SaaS)"

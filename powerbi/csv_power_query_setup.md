@@ -13,7 +13,7 @@ If you do **not** want to run PostgreSQL locally, you can switch all seven table
    ```
 2. Open `SaaS_Analytics_Dashboards.pbit` in **Power BI Desktop** (click **Cancel** if prompted to connect to PostgreSQL, then open **Transform data → Power Query Editor**).
 3. Create a Power Query parameter named `DataFolder` (Type: Text) pointing to your local `data\raw\` path, for example:
-   `C:\Users\<YourUser>\...\Product-Analytics-and-User-Growth_SaaS-main\data\raw\`
+   `C:\Users\<YourUser>\...\product-analytics-and-saas-growth\data\raw\`
 4. For each of the seven queries (`users`, `sessions`, `product_events`, `subscriptions`, `transactions`, `marketing_campaigns`, `support_tickets`), open **Advanced Editor** and replace the `PostgreSQL.Database(...)` query with:
 
 ### `users`

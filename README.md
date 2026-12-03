@@ -1,4 +1,4 @@
-# SaaS Growth and Product Analytics
+# Product Analytics and SaaS Growth
 
 **End-to-end SaaS product, revenue, retention, and marketing analytics using Python, DuckDB, PostgreSQL SQL, and Power BI.**
 
@@ -49,7 +49,7 @@ All seven datasets are **synthetic**, generated reproducibly (`random.seed(42)`,
 ## Repository Structure
 
 ```text
-saas-growth-analytics/
+product-analytics-and-saas-growth/
 ├── assets/Dashboards/
 │   ├── overview.png                  # Executive Overview dashboard
 │   ├── page_2.png                    # Product & User Engagement dashboard
@@ -72,7 +72,7 @@ saas-growth-analytics/
 │   ├── generate_all.py               # Runs missing generators in dependency order
 │   ├── run_sql_local.py              # Runs all 24 SQL queries locally via DuckDB
 │   └── load_postgres.py              # Optional PostgreSQL schema + CSV loader
-├── SaaS_Growth_Product_Analytics_Executive_Brief.pdf  # Executive Brief & Decision Readout PDF
+├── Product_Analytics_and_SaaS_Growth_Executive_Brief.pdf  # Executive Brief & Decision Readout PDF
 ├── SaaS_Analytics_Dashboards.pbit    # 3-page Power BI template
 ├── requirements.txt                  # Python dependencies
 ├── .env.example                      # Optional PostgreSQL environment template
@@ -86,8 +86,8 @@ saas-growth-analytics/
 ### 1. Clone and install Python dependencies
 
 ```powershell
-git clone https://github.com/Muskanchy431/saas-growth-analytics.git
-cd saas-growth-analytics
+git clone https://github.com/Muskanchy431/product-analytics-and-saas-growth.git
+cd product-analytics-and-saas-growth
 
 python -m venv .venv
 .\.venv\Scripts\Activate.ps1
@@ -144,7 +144,7 @@ python -m jupyter notebook notebooks\EDA.ipynb
 
 ## Key Analytical Findings
 
-All findings are from the **synthetic** dataset and reflect observed associations rather than causal relationships. See the [SaaS Growth and Product Analytics Executive Brief (PDF)](SaaS_Growth_Product_Analytics_Executive_Brief.pdf) for the executive readout, key tables, measurement caveats, and decision priorities.
+All findings are from the **synthetic** dataset and reflect observed associations rather than causal relationships. See the [Product Analytics and SaaS Growth Executive Brief (PDF)](Product_Analytics_and_SaaS_Growth_Executive_Brief.pdf) for the executive readout, key tables, measurement caveats, and decision priorities.
 
 | Area | Verified Finding |
 |---|---|

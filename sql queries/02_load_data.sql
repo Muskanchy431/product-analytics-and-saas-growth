@@ -1,5 +1,5 @@
 -- =====================================================
--- PRODUCT ANALYTICS & USER GROWTH — PSQL DATA LOADER
+-- PRODUCT ANALYTICS AND SAAS GROWTH — PSQL DATA LOADER
 -- =====================================================
 -- Run from the repository root after generating all CSVs:
 --   psql -h localhost -U postgres -d "Product Analytics (SaaS)" -v ON_ERROR_STOP=1 -f "sql queries/01_schema.sql"
